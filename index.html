@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="png" href="assets/logo.png">
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <title>English Janala</title>
+</head>
+<body>
+    <header>
+        <nav class="flex justify-between items-center p-5 bg-gray-100 border bottom-2 border-gray-300">
+        <div class="flex  items-center font-bold">
+            <span>English</span><img src="assets/logo.png" alt="Logo"><span>Janala</span>
+        </div>
+        <div class="flex gap-5 ">
+            <button class="btn btn-outline btn-primary font-bold" onclick="location.href='#FAQ'">FAQ</button>
+            <button class="btn btn-outline btn-primary font-bold" onclick="location.href='#Vocabularies'">Learn</button>
+            <button class="btn btn-outline btn-primary font-bold">Logout</button>
+        </div>
+    </nav>
+    <section class="mx-auto max-w-screen-xl flex justify-between items-center p-10 bg-gray-50">
+            <div class="">
+                <h1 class="font-bold text-2xl"><span class="text-blue-400">English</span> is Easy!!</h1>
+                <p class="text-wrap">আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে নিয়ে যাবে অন্য একটি Level এ</p>
+                 <input type="text" placeholder="Enter your Name" class="input mt-5" />
+                 <input type="text" placeholder="Enter your Name" class="input mt-5" />
+                 <button class="btn btn-active btn-primary p-5 text-xl mt-5">Get Started</button>
+            </div>
+            <img src="assets/hero-student.png" alt="Banner image">
+    </section>
+    </header>
+    <main class="mx-auto max-w-screen-5xl ">
+        <section id="Vocabularies" class="flex flex-col items-center justify-center p-10 ">
+            <h1 class="text-5xl font-bold"><span class="text-blue-600">Let's</span> Learn Vocabularies</h1>
+            <div id="lessoncontainer" class="mt-10">
+                <!-- <button class="btn btn-outline btn-primary font-bold  p-6 text-xl m-10"><i class="fa-solid fa-book-open"></i>Lesson-1</button> -->
+            </div>
+            <!-- Lessons Cards -->
+            <div id="Lessoncontainer" class=" rounded-xl bg-gray-200 mt-10 grid grid-cols-3 gap-5 p-10">
+                <!-- <div class="bg-white p-10 flex flex-col items-center justify-center gap-5">
+                    <h1 class="text-4xl font-bold">Eager</h1>
+                    <p class="text-xl">Meaning /Pronounciation</p>
+                    <h1 class="text-2xl">"আগ্রহী / ইগার"</h1>
+                    <div class="flex justify-between gap-30 mt-5">
+                        <button class="btn"><i class="fa-solid fa-circle-info"></i></button>
+                        <button class="btn"><i class="fa-solid fa-circle-play"></i></button>
+                    </div>
+                </div> -->
+                </div>
+            <!-- FAQ -->
+        </section>
+             
+        <section id="FAQ" class="flex flex-col items-center mt-50 mb-60 gap-10">
+            <h1 class="text-5xl font-bold"><Span class="text-blue-600">Frequently</Span> Asked Questions</h1>
+             <div>
+                <!-- FAQ 1 -->
+        <div tabindex="0" class="bg-gray-100 text-black font-bold text-2xl min-w-7xl my-5 collapse-plus collapse rounded-lg shadow-lg">
+        <div class="collapse-title font-semibold">1.How can I start learning English on this website?</div>
+        <div class="collapse-content text-lg text-gray-400">
+        You can start by exploring our beginner lessons, Interactive exercises, and quizzes. We also offer structred courses to guide you step by step.
+        </div>
+        </div>
+        <!-- FAQ 2 -->
+         <div tabindex="0" class="bg-gray-100 text-black font-bold text-2xl min-w-7xl my-5 collapse-plus collapse rounded-lg shadow-lg">
+        <div class="collapse-title font-semibold">2.Is this website free to use?</div>
+        <div class="collapse-content text-lg text-gray-400">
+       Yes! Most of our lessons and exercises are completely free. However, some premium courses and features may require a subscription.
+        </div>
+        </div>
+        <!-- FAQ 3 -->
+          <div tabindex="0" class="bg-gray-100 text-black font-bold text-2xl min-w-7xl my-5 collapse-plus collapse rounded-lg shadow-lg">
+        <div class="collapse-title font-semibold">3.Do I need to create on account?</div>
+        <div class="collapse-content text-lg text-gray-400">
+        No, you can start learning right away without an account. But creating a free account allows you to track your progress, save your results, and unlock extra features.
+        </div>
+        </div>
+        <!-- FAQ 4 -->
+          <div tabindex="0" class="bg-gray-100 text-black font-bold text-2xl min-w-7xl my-5 collapse-plus collapse rounded-lg shadow-lg">
+        <div class="collapse-title font-semibold">4.How can I build my English Vocabulary?</div>
+        <div class="collapse-content text-lg text-gray-400">
+        We provide vocabulary lists, flashcards, quizzes, and interactive games to help you remember and use new words effectively. Practicing daily will help you improve faster.
+        </div>
+        </div>
+        <!-- FAQ 5 -->
+          <div tabindex="0" class="bg-gray-100 text-black font-bold text-2xl min-w-7xl my-5 collapse-plus collapse rounded-lg shadow-lg">
+        <div class="collapse-title font-semibold">1.Do you offer certificates for completed courses?</div>
+        <div class="collapse-content text-lg text-gray-400">
+        Yes, we offer digital certificates for selected courses. These certificates can be downloaded, shared on social media, or added to your résumé.
+        </div>
+        </div>
+
+        </div>
+                
+     </div>
+        </section>
+    </main>
+    <footer class="mx-auto p-20 bg-gray-100 border-t-2 border-gray-300 flex justify-between items-center">
+
+        <div class="flex flex-col gap-5">
+        <div class="flex  items-center font-bold">
+            <span>English</span><img src="assets/logo.png" alt="Logo"><span>Janala</span>
+        </div>
+        <div>
+                <p>ইংরেজি শিখুন সহজে</p>
+                <p>Providing ED-Tech Application since 2025</p>
+            </div>
+        </div>
+
+        <div class="flex flex-col gap-5">
+            <h3 class="text-gray-600">FOLLOW US</h3>
+            <!-- Footer images -->
+            <div class="flex gap-5">
+                <img src="assets/fb-thumb.png" alt="">
+                <img src="assets/youtube-thumb.png" alt="">
+                <img src="assets/instagram-thumb.png" alt="">
+            </div>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>
